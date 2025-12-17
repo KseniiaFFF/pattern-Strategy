@@ -1,2 +1,1 @@
-# pattern-Strategy
-Description pattern
+#Patterns
